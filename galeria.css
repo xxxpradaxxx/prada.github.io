@@ -1,0 +1,15 @@
+body {
+background-color: black;
+text-align: center;
+}
+h1 {
+color:red;
+}
+table {
+margin: 0 auto;
+border-collapse: collapse;
+}
+td {
+padding: 10px;
+border: 1px transparent #ccc;
+}
